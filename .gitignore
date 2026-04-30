@@ -9,8 +9,6 @@ build/
 .next/
 
 # Environment secrets — NEVER commit
-.env
-.env.local
 .env.*.local
 
 # SQLite databases
@@ -43,6 +41,6 @@ coverage/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
+config.bat
